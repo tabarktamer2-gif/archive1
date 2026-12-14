@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" fill="none">
+  <defs>
+    <linearGradient id="screen" x1="210" y1="93" x2="546" y2="315" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9ECBF0"/>
+      <stop offset="1" stop-color="#204468"/>
+    </linearGradient>
+    <linearGradient id="laptopBase" x1="127" y1="350" x2="591" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9DDF9"/>
+      <stop offset=".48" stop-color="#9ECBF0"/>
+      <stop offset="1" stop-color="#2B537A"/>
+    </linearGradient>
+    <linearGradient id="paperPages" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F2F5F8"/>
+      <stop offset="1" stop-color="#B9DDF9"/>
+    </linearGradient>
+    <filter id="laptopShadow" x="45" y="45" width="675" height="450" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="floatingShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#2B537A" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <ellipse cx="376" cy="449" rx="317" ry="20" fill="#2B537A" opacity=".13"/>
+  <g filter="url(#laptopShadow)">
+    <path d="M154 80c0-13 10-23 23-23h356c13 0 23 10 23 23v260H154V80z" fill="#204468"/>
+    <path d="M170 82c0-7 5-12 12-12h345c7 0 12 5 12 12v238H170V82z" fill="url(#screen)"/>
+    <path d="M185 91h337v212H185z" fill="#2B537A"/>
+    <path d="M198 104h311v183H198z" fill="#F2F5F8"/>
+    <path d="M198 104h311v34H198z" fill="#B9DDF9"/>
+    <circle cx="214" cy="121" r="6" fill="#9ECBF0"/><circle cx="234" cy="121" r="6" fill="#2B537A" opacity=".65"/><circle cx="254" cy="121" r="6" fill="#2B537A" opacity=".4"/>
+    <rect x="213" y="153" width="185" height="111" rx="6" fill="#2B537A"/>
+    <path d="M213 153h185v111H213z" fill="url(#screen)" opacity=".94"/>
+    <path d="M285 183c0-14 11-25 25-25s25 11 25 25v8h-50z" fill="#B9DDF9"/>
+    <path d="M276 234c3-29 15-43 34-43s31 14 34 43z" fill="#9ECBF0"/>
+    <circle cx="310" cy="184" r="22" fill="#F2F5F8" opacity=".22"/>
+    <path d="m304 174 19 11-19 11z" fill="#F2F5F8"/>
+    <path d="M416 163h72M416 177h56M416 191h65" stroke="#9ECBF0" stroke-opacity=".54" stroke-width="5" stroke-linecap="round"/>
+    <path d="M416 218h72M416 232h53M416 246h67" stroke="#B9DDF9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M154 340h402l54 45H99z" fill="url(#laptopBase)"/>
+    <path d="M189 346h329l21 24H166z" fill="#2B537A"/>
+    <g stroke="#B9DDF9" stroke-opacity=".7" stroke-width="3">
+      <path d="M207 353h25m12 0h25m12 0h25m12 0h25m12 0h25m12 0h25m12 0h25"/>
+      <path d="M197 362h25m12 0h25m12 0h25m12 0h25m12 0h25m12 0h25m12 0h25m12 0h25"/>
+    </g>
+    <path d="M280 380h145l-12 9H292z" fill="#F2F5F8" opacity=".74"/>
+    <path d="M101 387c161 13 344 14 515-1" stroke="#F2F5F8" stroke-opacity=".64" stroke-width="3"/>
+  </g>
+  <g filter="url(#floatingShadow)">
+    <path d="M56 389h136v34H56z" fill="#2B537A"/>
+    <path d="M64 378h128v12H64z" fill="url(#paperPages)"/>
+    <path d="M72 354h126v24H72z" fill="#9ECBF0"/>
+    <path d="M80 343h118v12H80z" fill="url(#paperPages)"/>
+    <path d="M91 319h106v24H91z" fill="#B9DDF9"/>
+    <path d="M91 319h106v7H91zM72 354h126v6H72zM56 389h136v7H56z" fill="#F2F5F8" opacity=".72"/>
+    <path d="M91 325h10v17H91zM64 384h12v36H64z" fill="#2B537A" opacity=".52"/>
+  </g>
+  <g filter="url(#floatingShadow)">
+    <path d="m484 118 78-47 115 34-90 54z" fill="#2B537A"/>
+    <path d="m499 115 63-37 91 27-66 39z" fill="#9ECBF0"/>
+    <path d="m499 115 88 8 66-18v21c-37 28-76 38-110 14z" fill="#2B537A"/>
+    <path d="m562 123-1 48" stroke="#B9DDF9" stroke-width="4"/>
+    <circle cx="561" cy="172" r="6" fill="#B9DDF9"/>
+    <path d="M561 178c-5 32 19 39 10 64-4 12-13 16-19 11 13-14 2-23-3-33-6-12 3-26 12-42z" fill="#B9DDF9"/>
+    <path d="M492 193c15-17 34-19 51-3" stroke="#F2F5F8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <circle cx="635" cy="220" r="27" fill="#B9DDF9" opacity=".8"/>
+    <path d="m626 207 18 13-18 13z" fill="#2B537A"/>
+    <path d="m692 157 5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#9ECBF0"/>
+    <path d="m74 272 4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#9ECBF0"/>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" fill="none">
+  <defs>
+    <linearGradient id="boardFrame" x1="90" y1="66" x2="640" y2="418" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9DDF9"/>
+      <stop offset=".48" stop-color="#9ECBF0"/>
+      <stop offset="1" stop-color="#2B537A"/>
+    </linearGradient>
+    <linearGradient id="boardSurface" x1="220" y1="120" x2="570" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F5F8"/>
+      <stop offset="1" stop-color="#B9DDF9"/>
+    </linearGradient>
+    <linearGradient id="paperNote" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F2F5F8"/>
+      <stop offset="1" stop-color="#B9DDF9"/>
+    </linearGradient>
+    <filter id="boardShadow" x="30" y="25" width="700" height="465" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15"/>
+      <feOffset dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="noteShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#2B537A" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <ellipse cx="382" cy="449" rx="314" ry="23" fill="#2B537A" opacity=".13"/>
+  <g filter="url(#boardShadow)">
+    <path d="M83 68c0-16 13-29 29-29h531c16 0 29 13 29 29v319c0 16-13 29-29 29H112c-16 0-29-13-29-29V68z" fill="url(#boardFrame)"/>
+    <path d="M101 68c0-7 5-12 12-12h529c7 0 12 5 12 12v299c0 7-5 12-12 12H113c-7 0-12-5-12-12V68z" fill="url(#boardSurface)"/>
+    <path d="M119 82h162v267H119z" fill="#F2F5F8"/>
+    <path d="M294 82h162v267H294z" fill="#B9DDF9"/>
+    <path d="M469 82h167v267H469z" fill="#F2F5F8"/>
+    <path d="M119 151h162M294 151h162M469 151h167" stroke="#9ECBF0" stroke-opacity=".56" stroke-width="3"/>
+    <text x="200" y="133" fill="#2B537A" font-family="Georgia,serif" font-size="54" font-weight="700" text-anchor="middle">K</text>
+    <text x="375" y="133" fill="#2B537A" font-family="Georgia,serif" font-size="54" font-weight="700" text-anchor="middle">W</text>
+    <text x="552" y="133" fill="#2B537A" font-family="Georgia,serif" font-size="54" font-weight="700" text-anchor="middle">L</text>
+    <text x="200" y="179" fill="#2B537A" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">ماذا أعرف؟</text>
+    <text x="375" y="179" fill="#2B537A" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">ماذا أريد أن أعرف؟</text>
+    <text x="552" y="179" fill="#2B537A" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">ماذا تعلمت؟</text>
+    <path d="M119 206h162M294 206h162M469 206h167" stroke="#9ECBF0" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+  <g filter="url(#noteShadow)">
+    <path d="M138 222h116v78H138z" fill="#B9DDF9" transform="rotate(-3 138 222)"/>
+    <path d="M151 245h81M151 259h67M151 273h76" stroke="#2B537A" stroke-opacity=".48" stroke-width="4" stroke-linecap="round"/>
+    <path d="M322 226h110v79H322z" fill="#F2F5F8" transform="rotate(3 322 226)"/>
+    <path d="M338 248h77M338 263h61M338 278h74" stroke="#9ECBF0" stroke-opacity=".46" stroke-width="4" stroke-linecap="round"/>
+    <path d="M492 221h117v82H492z" fill="#9ECBF0" transform="rotate(-2 492 221)"/>
+    <path d="M509 245h82M509 261h67M509 277h78" stroke="#F2F5F8" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M103 403v38m526-38v38" stroke="#2B537A" stroke-width="12" stroke-linecap="round"/>
+    <path d="M103 440h526" stroke="#9ECBF0" stroke-width="12" stroke-linecap="round"/>
+    <path d="M126 424h475" stroke="#B9DDF9" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#noteShadow)">
+    <path d="M30 378h98v44H30z" fill="#2B537A"/>
+    <path d="M36 366h91v14H36z" fill="#F2F5F8"/>
+    <path d="M42 352h84v14H42z" fill="#9ECBF0"/>
+    <path d="M48 342h77v10H48z" fill="#B9DDF9"/>
+    <path d="M37 378v44m12-44v44" stroke="#B9DDF9" stroke-width="2" opacity=".68"/>
+    <path d="M652 380l15-7 61 19-16 9z" fill="#9ECBF0"/>
+    <path d="m668 378 9-4 59 19-9 4z" fill="#B9DDF9"/>
+    <path d="m727 393-5 28-17-4 9-26z" fill="#2B537A"/>
+    <path d="m713 417-8 18 17-12" fill="#204468"/>
+  </g>
+  <path d="M678 151c0-26 20-46 45-46s45 20 45 46c0 19-9 30-28 43-11 8-14 15-14 24h-8c0-14 5-23 18-33 17-12 24-21 24-34 0-21-16-38-37-38s-37 17-37 38z" fill="#2B537A"/>
+  <path d="M720 228h9m-9 13h9" stroke="#9ECBF0" stroke-width="7" stroke-linecap="round"/>
+  <path d="m94 127 4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#9ECBF0"/>
+</svg>
